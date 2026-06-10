@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0, user-scalable=no">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>AI产品经理招聘地图 - 深圳</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { height: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        html, body, #container { height: 100%; width: 100%; }
+        
+        /* 信息面板 */
+        .info-panel {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 320px;
+            max-height: calc(100% - 40px);
+            background: rgba(255,255,255,0.98);
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            z-index: 100;
+            overflow: hidden;
+        }
+        .info-header {
+            background: linear-gradient(135deg, #3388ff 0%, #1a5fcf 100%);
+            color: #fff;
+            padding: 15px;
+        }
+        .info-header h3 { font-size: 16px; margin-bottom: 5px; }
+        .info-header p { font-size: 12px; opacity: 0.9; }
+        .info-content {
+            max-height: 400px;
+            overflow-y: auto;
+            padding: 10px;
+        }
+        
+        /* 公司卡片 */
+        .company-card {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .company-card:hover {
+            border-color: #3388ff;
+            box-shadow: 0 2px 10px rgba(51,136,255,0.1);
+        }
+        .company-card.active {
+            border-color: #3388ff;
+            background: #f0f7ff;
+        }
+        .company-name {
+            font-weight: 600;
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .job-name {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        .job-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            font-size: 11px;
+        }
+        .job-meta span {
+            background: #f0f0f0;
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: #555;
+        }
+        .job-meta .salary { background: #e8f5e9; color: #2e7d32; font-weight: 500; }
+        .job-meta .area { background: #e3f2fd; color: #1565c0; }
+        
+        /* 弹窗信息窗口 */
+        .info-window {
+            padding: 10px;
+            min-width: 250px;
+        }
+        .info-window h4 {
+            font-size: 15px;
+            color: #333;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        .info-window p {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        .info-window a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 6px 15px;
+            background: #3388ff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+        .info-window a:hover { background: #2979e6; }
+        
+        /* 统计栏 */
+        .stats-bar {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(255,255,255,0.95);
+            padding: 10px 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            z-index: 100;
+            font-size: 12px;
+            color: #666;
+        }
+        .stats-bar strong { color: #3388ff; }
+        
+        /* 加载状态 */
+        #status {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            z-index: 200;
+            text-align: center;
+        }
+        #status.hidden { display: none; }
+        #status .spinner {
+            width: 30px;
+            height: 30px;
+            border: 3px solid #f0f0f0;
+            border-top-color: #3388ff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div id="container"></div>
+    
+    <div id="status">
+        <div class="spinner"></div>
+        <p id="status-text">加载中...</p>
+    </div>
+    
+    <div class="info-panel">
+        <div class="info-header">
+            <h3>📍 AI产品经理招聘地图</h3>
+            <p>深圳区域 · 点击标记查看详情</p>
+        </div>
+        <div class="info-content" id="company-list">
+            <!-- 公司列表会动态填充 -->
+        </div>
+    </div>
+    
+    <div class="stats-bar" id="stats-bar">
+        共 <strong id="total-count">0</strong> 家公司 · 
+        <strong id="shown-count">0</strong> 个标记点
+    </div>
+
+    <!-- 百度地图API -->
+    <script type="text/javascript" src="https://api.map.baidu.com/api?v=1.0&type=webgl&ak=StsKdcIR97bVkfYpmA3SC5S5wykqspl2"></script>
+    
+    <script>
+        var map, markers = [], currentInfoWindow = null;
+        
+        // 初始化
+        function init() {
+            var checkCount = 0;
+            var checkInterval = setInterval(function() {
+                checkCount++;
+                if (typeof BMapGL !== 'undefined') {
+                    clearInterval(checkInterval);
+                    document.getElementById('status-text').textContent = '地图初始化中...';
+                    createMap();
+                } else if (checkCount > 100) {
+                    clearInterval(checkInterval);
+                    document.getElementById('status-text').textContent = '地图加载超时';
+                }
+            }, 50);
+        }
+        
+        function createMap() {
+            // 创建地图 - 默认显示深圳
+            map = new BMapGL.Map("container");
+            var center = new BMapGL.Point(114.05, 22.55);
+            map.centerAndZoom(center, 11);
+            map.enableScrollWheelZoom();
+            map.addControl(new BMapGL.ZoomControl());
+            map.addControl(new BMapGL.ScaleControl());
+            
+            // 加载标记数据
+            loadMarkers();
+        }
+        
+        // 加载标记点数据
+        function loadMarkers() {
+            fetch('jobs_markers.json')
+                .then(function(response) { return response.json(); })
+                .then(function(data) {
+                    document.getElementById('status').classList.add('hidden');
+                    document.getElementById('total-count').textContent = data.features.length;
+                    document.getElementById('shown-count').textContent = data.features.length;
+                    
+                    // 添加标记点
+                    data.features.forEach(function(feature) {
+                        var props = feature.properties;
+                        var coords = feature.geometry.coordinates;
+                        var point = new BMapGL.Point(coords[0], coords[1]);
+                        
+                        // 创建标记
+                        var marker = new BMapGL.Marker(point);
+                        marker.properties = props;
+                        marker.addEventListener('click', function() {
+                            showInfoWindow(this);
+                            highlightCard(props.company);
+                        });
+                        map.addOverlay(marker);
+                        markers.push(marker);
+                    });
+                    
+                    // 渲染公司列表
+                    renderCompanyList(data.features);
+                })
+                .catch(function(err) {
+                    document.getElementById('status-text').textContent = '数据加载失败';
+                    console.error(err);
+                });
+        }
+        
+        // 显示信息窗口
+        function showInfoWindow(marker) {
+            var props = marker.properties;
+            
+            var content = '<div class="info-window">' +
+                '<h4>' + props.company + '</h4>' +
+                '<p><strong>职位:</strong> ' + props.job + '</p>' +
+                '<p><strong>薪资:</strong> ' + props.salary + '</p>' +
+                '<p><strong>地区:</strong> ' + props.area + '</p>' +
+                '<p><strong>经验:</strong> ' + props.year + ' | <strong>学历:</strong> ' + props.degree + '</p>' +
+                '<p><strong>HR:</strong> ' + props.hr + ' (' + props.hrPos + ')</p>';
+            
+            // 添加标签
+            if (props.tags && props.tags.length > 0) {
+                content += '<p><strong>标签:</strong> ' + props.tags.join(', ') + '</p>';
+            }
+            
+            content += '<a href="' + props.href + '" target="_blank">查看职位详情 →</a>' +
+                '</div>';
+            
+            var infoWindow = new BMapGL.InfoWindow(content, {
+                width: 280,
+                height: 0,
+                offset: new BMapGL.Size(0, -25)
+            });
+            
+            map.openInfoWindow(infoWindow, marker.getPosition());
+        }
+        
+        // 渲染公司列表
+        function renderCompanyList(features) {
+            var listEl = document.getElementById('company-list');
+            var html = '';
+            
+            features.forEach(function(feature) {
+                var props = feature.properties;
+                html += '<div class="company-card" data-company="' + props.company + '">' +
+                    '<div class="company-name">' + props.company + '</div>' +
+                    '<div class="job-name">' + props.job + '</div>' +
+                    '<div class="job-meta">' +
+                    '<span class="salary">' + props.salary + '</span>' +
+                    '<span class="area">' + props.area + '</span>' +
+                    '<span>' + props.year + '</span>' +
+                    '<span>' + props.degree + '</span>' +
+                    '</div>' +
+                    '</div>';
+            });
+            
+            listEl.innerHTML = html;
+            
+            // 添加卡片点击事件
+            listEl.querySelectorAll('.company-card').forEach(function(card) {
+                card.addEventListener('click', function() {
+                    var company = this.dataset.company;
+                    var marker = markers.find(function(m) {
+                        return m.properties.company === company;
+                    });
+                    if (marker) {
+                        map.centerAndZoom(marker.getPosition(), 14);
+                        showInfoWindow(marker);
+                        highlightCard(company);
+                    }
+                });
+            });
+        }
+        
+        // 高亮卡片
+        function highlightCard(company) {
+            document.querySelectorAll('.company-card').forEach(function(card) {
+                card.classList.remove('active');
+                if (card.dataset.company === company) {
+                    card.classList.add('active');
+                    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+            });
+        }
+        
+        // 启动
+        init();
+    </script>
+</body>
+</html>

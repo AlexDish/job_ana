@@ -1,0 +1,1938 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.216576,
+          22.7042
+        ]
+      },
+      "properties": {
+        "jobId": "171231549",
+        "company": "深圳市瀚数科技",
+        "job": "AI 应用工程师 / 大模型应用开发",
+        "salary": "1.8-2.5万",
+        "area": "深圳",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "许子尘",
+        "hrPos": "人资经理",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "mysql",
+          "数据库",
+          "linux",
+          "css",
+          "html",
+          "vue",
+          "前端",
+          "git",
+          "js",
+          "五险一金"
+        ],
+        "href": "https://jobs.51job.com/shenzhen/171231549.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "少于50人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.855918,
+          22.710674
+        ]
+      },
+      "properties": {
+        "jobId": "172427863",
+        "company": "深圳市创世纪机械",
+        "job": "AI应用工程师",
+        "salary": "1.5-2.5万·13薪",
+        "area": "深圳·宝安区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "岳先生",
+        "hrPos": "招聘顾问",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "计算机",
+          "数据库",
+          "开发",
+          "软件工程",
+          "ai",
+          "架构设计",
+          "微服务",
+          "缓存",
+          "人工智能",
+          "量化",
+          "五险一金",
+          "带薪年假",
+          "定期体检",
+          "包住",
+          "有餐补"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-baq/172427863.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.336889,
+          22.670426
+        ]
+      },
+      "properties": {
+        "jobId": "171853501",
+        "company": "深圳市昌红科技",
+        "job": "AI应用开发工程师",
+        "salary": "1.5-2.5万",
+        "area": "深圳·坪山区",
+        "year": "1-3年",
+        "degree": "本科",
+        "hr": "李萍",
+        "hrPos": "人事",
+        "tags": [
+          "1-3年",
+          "本科",
+          "计算机",
+          "mysql",
+          "数据库",
+          "erp",
+          "调试",
+          "自动化",
+          "团队管理",
+          "软件工程",
+          "ai",
+          "mes"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-psq/171853501.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "500-1000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.95936,
+          22.53577
+        ]
+      },
+      "properties": {
+        "jobId": "171792018",
+        "company": "深圳模德宝科技",
+        "job": "大模型应用开发工程师",
+        "salary": "3.5-4.5万·13薪",
+        "area": "深圳·南山区",
+        "year": "5-8年",
+        "degree": "本科",
+        "hr": "刘女士",
+        "hrPos": "HR",
+        "tags": [
+          "5-8年",
+          "本科",
+          "agent",
+          "五险一金",
+          "年终奖金",
+          "定期体检",
+          "绩效奖金",
+          "员工旅游",
+          "带薪年假",
+          "周末双休",
+          "节日福利"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/171792018.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.909468,
+          22.540826
+        ]
+      },
+      "properties": {
+        "jobId": "171232843",
+        "company": "深圳市航天无线通信技术",
+        "job": "Ai应用工程师",
+        "salary": "1.3-2.6万",
+        "area": "深圳·南山区",
+        "year": "2年及以上",
+        "degree": "本科",
+        "hr": "杨先生",
+        "hrPos": "总监",
+        "tags": [
+          "2年及以上",
+          "本科",
+          "ai",
+          "人工智能",
+          "选型",
+          "深度学习",
+          "应用开发",
+          "机器学习框架",
+          "智能问答",
+          "模型测试",
+          "五险一金",
+          "餐饮补贴",
+          "专业培训",
+          "定期体检",
+          "双休"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/171232843.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.947286,
+          22.514705
+        ]
+      },
+      "properties": {
+        "jobId": "172413496",
+        "company": "诚迈科技",
+        "job": "AI应用工程师",
+        "salary": "1.4-2万",
+        "area": "深圳",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "吴女士",
+        "hrPos": "HR",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "c++",
+          "性能调优",
+          "电气工程",
+          "信息系统",
+          "深度学习",
+          "计算机科学",
+          "tensorflow",
+          "cnn",
+          "客户成功",
+          "调试优化",
+          "五险一金",
+          "带薪年假",
+          "周末双休",
+          "节日福利"
+        ],
+        "href": "https://jobs.51job.com/shenzhen/172413496.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.01138,
+          22.599644
+        ]
+      },
+      "properties": {
+        "jobId": "172398466",
+        "company": "芯思杰技术（深圳）",
+        "job": "高级AI应用工程师",
+        "salary": "2.5-2.8万",
+        "area": "深圳·南山区",
+        "year": "10年及以上",
+        "degree": "本科",
+        "hr": "唐敏芮",
+        "hrPos": "HR",
+        "tags": [
+          "10年及以上",
+          "本科",
+          "计算机",
+          "java",
+          "mysql",
+          "oracle",
+          "数据库",
+          "redis",
+          "研发",
+          "软件工程",
+          "ai",
+          "微服务"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/172398466.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.000028,
+          22.677467
+        ]
+      },
+      "properties": {
+        "jobId": "171027402",
+        "company": "台亦光电科技（深圳）",
+        "job": "AI应用工程师",
+        "salary": "1.5-2万",
+        "area": "深圳·龙华区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "胡冲",
+        "hrPos": "人事",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "ai",
+          "人工智能",
+          "需求分析",
+          "系统设计",
+          "智能化",
+          "工程实现",
+          "五险一金"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lhq/171027402.html?s=sou_sou_soulb&t=0_0&req=c4747a39c25d6d69d882ce8929568af6",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.992581,
+          22.694275
+        ]
+      },
+      "properties": {
+        "jobId": "172181699",
+        "company": "深圳作为科技",
+        "job": "人形机器人应用工程师",
+        "salary": "2.5-4万",
+        "area": "深圳",
+        "year": "2年及以上",
+        "degree": "本科",
+        "hr": "李晓天",
+        "hrPos": "招聘经理",
+        "tags": [
+          "2年及以上",
+          "本科",
+          "c++",
+          "ai",
+          "架构设计",
+          "技术方案",
+          "现场调试",
+          "接口文档",
+          "版本迭代",
+          "视觉",
+          "激光",
+          "问题排查",
+          "五险一金",
+          "年终奖金",
+          "绩效奖金",
+          "带薪年假",
+          "体检",
+          "团队氛围好",
+          "晋升空间大"
+        ],
+        "href": "https://jobs.51job.com/shenzhen/172181699.html?s=sou_sou_soulb&t=0_0&req=2e52decf9c38374aa450ff0d1a3f7e8c",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.93105,
+          22.731085
+        ]
+      },
+      "properties": {
+        "jobId": "172126233",
+        "company": "深圳科瑞技术",
+        "job": "AI应用工程师",
+        "salary": "1.5-2万·13薪",
+        "area": "深圳·光明区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "张先生",
+        "hrPos": "集团招聘主管",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "计算机",
+          "运营",
+          "自动化",
+          "c#",
+          "软件",
+          "大数据",
+          "ai",
+          "架构设计",
+          "技术方案",
+          "机加工",
+          "年终奖金",
+          "绩效奖金",
+          "周末双休",
+          "节日福利",
+          "有餐补",
+          "定期团建",
+          "住房补贴"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-gmq/172126233.html?s=sou_sou_soulb&t=0_0&req=2e52decf9c38374aa450ff0d1a3f7e8c",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.06797,
+          22.610374
+        ]
+      },
+      "properties": {
+        "jobId": "172356645",
+        "company": "深圳制熵创新科技",
+        "job": "AI 智能化应用工程师",
+        "salary": "1.5-2.3万·13薪",
+        "area": "深圳·龙岗区",
+        "year": "无需经验",
+        "degree": "本科",
+        "hr": "密女士",
+        "hrPos": "TA",
+        "tags": [
+          "无需经验",
+          "本科",
+          "计算机",
+          "数据库",
+          "项目管理",
+          "行政",
+          "自动化",
+          "软件工程",
+          "大数据",
+          "数据统计",
+          "ai",
+          "人工智能",
+          "五险一金",
+          "带薪年假",
+          "带薪病假",
+          "定期体检",
+          "周末双休"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lgq/172356645.html?s=sou_sou_soulb&t=0_0&req=5e6c15c9318edf20c8253363d2f5885b",
+        "companySize": "50-150人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.06797,
+          22.610374
+        ]
+      },
+      "properties": {
+        "jobId": "171187354",
+        "company": "浙江弓叶具身科技",
+        "job": "大模型应用工程师（Agent方向）",
+        "salary": "3-5万",
+        "area": "深圳·龙岗区",
+        "year": "无需经验",
+        "degree": "博士",
+        "hr": "朱先生",
+        "hrPos": "招聘主管",
+        "tags": [
+          "无需经验",
+          "博士",
+          "计算机",
+          "测试",
+          "自动化",
+          "电子信息",
+          "人工智能",
+          "图像处理",
+          "制造",
+          "代码规范",
+          "视觉",
+          "语言",
+          "五险一金",
+          "员工旅游",
+          "专业培训",
+          "弹性工作",
+          "定期体检",
+          "年终奖金",
+          "通讯补贴",
+          "餐饮补贴",
+          "交通补贴",
+          "绩效奖金",
+          "带薪年假",
+          "有餐补",
+          "定期团建",
+          "出差补贴"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lgq/171187354.html?s=sou_sou_soulb&t=0_0&req=5e6c15c9318edf20c8253363d2f5885b",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.944451,
+          22.523881
+        ]
+      },
+      "properties": {
+        "jobId": "171203414",
+        "company": "深圳市永万丰实业",
+        "job": "企业 AI 应用工程师",
+        "salary": "1.5-2.1万",
+        "area": "深圳·南山区",
+        "year": "1-3年",
+        "degree": "本科",
+        "hr": "黄女士",
+        "hrPos": "hr",
+        "tags": [
+          "1-3年",
+          "本科",
+          "javascript",
+          "erp",
+          "自动化",
+          "编程",
+          "化工",
+          "ai",
+          "crm",
+          "部署",
+          "数字化",
+          "润滑油",
+          "培训",
+          "五险一金",
+          "带薪年假",
+          "带薪病假",
+          "零食下午茶",
+          "出差补贴",
+          "定期团建"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/171203414.html?s=sou_sou_soulb&t=0_0&req=de8d57c0bbd596d0d7bae4335489fcd1",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.998708,
+          22.594185
+        ]
+      },
+      "properties": {
+        "jobId": "171077220",
+        "company": "深圳市爱德泰科技",
+        "job": "AI应用工程师(J10085)",
+        "salary": "1.3-2.1万",
+        "area": "深圳·南山区",
+        "year": "3年",
+        "degree": "本科",
+        "hr": "王女士",
+        "hrPos": "HRBP",
+        "tags": [
+          "3年",
+          "本科",
+          "AI应用",
+          "培训",
+          "五险一金",
+          "员工旅游",
+          "专业培训",
+          "餐饮补贴",
+          "年终奖金",
+          "租房补贴",
+          "定期团建",
+          "带薪年假",
+          "绩效奖金"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/171077220.html?s=sou_sou_soulb&t=0_0&req=de8d57c0bbd596d0d7bae4335489fcd1",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.954312,
+          22.556962
+        ]
+      },
+      "properties": {
+        "jobId": "172091274",
+        "company": "深圳市云积分科技",
+        "job": "AI Coding 应用研发工程师",
+        "salary": "8千-1.2万",
+        "area": "深圳·南山区",
+        "year": "无需经验",
+        "degree": "本科",
+        "hr": "沈女士",
+        "hrPos": "HR",
+        "tags": [
+          "无需经验",
+          "本科",
+          "五险一金",
+          "带薪年假",
+          "带薪病假",
+          "年终奖金",
+          "定期团建"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/172091274.html?s=sou_sou_soulb&t=0_0&req=4509b1a4e23f0a414341616b9d477a04",
+        "companySize": "50-150人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.05868,
+          22.546337
+        ]
+      },
+      "properties": {
+        "jobId": "172375754",
+        "company": "云链数智科技（深圳）",
+        "job": "中级AI应用开发工程师",
+        "salary": "2.5-3万",
+        "area": "深圳·福田区",
+        "year": "1-3年",
+        "degree": "本科",
+        "hr": "姚先生",
+        "hrPos": "招聘主管",
+        "tags": [
+          "1-3年",
+          "本科",
+          "计算机",
+          "java",
+          "mysql",
+          "开发",
+          "异常处理",
+          "数据库设计",
+          "数学",
+          "ai",
+          "系统集成",
+          "技术文档",
+          "五险一金",
+          "年终奖金",
+          "绩效奖金",
+          "定期体检",
+          "通讯补贴",
+          "带薪年假",
+          "补充医疗保险"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-ftq/172375754.html?s=sou_sou_soulb&t=0_0&req=4509b1a4e23f0a414341616b9d477a04",
+        "companySize": "",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.801832,
+          22.749683
+        ]
+      },
+      "properties": {
+        "jobId": "172104218",
+        "company": "深圳市宝泽热流道",
+        "job": "AI应用工程师",
+        "salary": "1.5-2.5万",
+        "area": "深圳·宝安区",
+        "year": "无需经验",
+        "degree": "本科",
+        "hr": "赵女士",
+        "hrPos": "人事",
+        "tags": [
+          "无需经验",
+          "本科",
+          "3d建模",
+          "solidworks",
+          "cad",
+          "图纸",
+          "数据库",
+          "热流道设计",
+          "工程软件",
+          "ai",
+          "2d出图",
+          "尺寸标注",
+          "绩效奖金",
+          "带薪年假",
+          "节日福利"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-baq/172104218.html?s=sou_sou_soulb&t=0_0&req=cd08c59f421351fa2687b0a702f9e545",
+        "companySize": "50-150人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.928585,
+          22.645925
+        ]
+      },
+      "properties": {
+        "jobId": "171648516",
+        "company": "深圳市富兰瓦时技术",
+        "job": "大模型应用开发工程师 (MJ000154)",
+        "salary": "4-7万",
+        "area": "深圳·宝安区",
+        "year": "5年及以上",
+        "degree": "本科",
+        "hr": "胡政",
+        "hrPos": "招聘专员",
+        "tags": [
+          "5年及以上",
+          "本科",
+          "方案设计",
+          "数学",
+          "ai",
+          "深度学习",
+          "计算机科学",
+          "应用开发",
+          "技术调研",
+          "代码评审",
+          "技术分享",
+          "算法开发",
+          "培训",
+          "五险一金",
+          "交通补贴",
+          "专业培训",
+          "通讯补贴",
+          "餐饮补贴",
+          "定期体检",
+          "年终奖金",
+          "绩效奖金",
+          "带薪年假",
+          "定期团建"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-baq/171648516.html?s=sou_sou_soulb&t=0_0&req=cd08c59f421351fa2687b0a702f9e545",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.418496,
+          22.752317
+        ]
+      },
+      "properties": {
+        "jobId": "172311420",
+        "company": "深圳康泰健医疗科技",
+        "job": "BI/RPA 应用工程师",
+        "salary": "1.2-1.8万",
+        "area": "深圳·坪山区",
+        "year": "4年及以上",
+        "degree": "本科",
+        "hr": "蔡伟",
+        "hrPos": "招聘经理",
+        "tags": [
+          "4年及以上",
+          "本科",
+          "sql",
+          "运维",
+          "bi",
+          "rpa",
+          "帆软bi",
+          "python",
+          "ai",
+          "五险一金",
+          "带薪年假",
+          "定期体检",
+          "包住",
+          "免费班车"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-psq/172311420.html?s=sou_sou_soulb&t=0_0&req=cd08c59f421351fa2687b0a702f9e545",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.118691,
+          22.551695
+        ]
+      },
+      "properties": {
+        "jobId": "171859275",
+        "company": "深圳市现代农业装备研究院",
+        "job": "AI应用开发工程师",
+        "salary": "1.3-2万",
+        "area": "深圳·罗湖区",
+        "year": "3年及以上",
+        "degree": "硕士",
+        "hr": "廖女士",
+        "hrPos": "人事经理",
+        "tags": [
+          "3年及以上",
+          "硕士",
+          "ai",
+          "python",
+          "ai平台",
+          "dify",
+          "SGLang",
+          "社保",
+          "五险一金",
+          "定期体检",
+          "年终奖金",
+          "餐饮补贴",
+          "节日福利",
+          "周末双休",
+          "带薪年假",
+          "公积金",
+          "团队氛围",
+          "氛围融洽",
+          "补贴",
+          "专业培训"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-luohuqu/171859275.html?s=sou_sou_soulb&t=0_0&req=7e3223ca0c9091bbdd0f53d8913d0208",
+        "companySize": "50-150人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.066331,
+          22.608738
+        ]
+      },
+      "properties": {
+        "jobId": "161691047",
+        "company": "深圳市智通国际科技创新研究中心",
+        "job": "AI应用开发工程师",
+        "salary": "2-3.5万",
+        "area": "深圳·龙岗区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "桂女士",
+        "hrPos": "人事",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "人工智能",
+          "agent",
+          "知识库管理",
+          "知识图谱",
+          "五险一金",
+          "绩效奖金",
+          "带薪年假",
+          "周末双休",
+          "节日福利"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lgq/161691047.html?s=sou_sou_soulb&t=0_0&req=7e3223ca0c9091bbdd0f53d8913d0208",
+        "companySize": "少于50人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.031875,
+          22.65596
+        ]
+      },
+      "properties": {
+        "jobId": "170902360",
+        "company": "广东广信通信服务",
+        "job": "AI应用工程师",
+        "salary": "1.7-3万",
+        "area": "深圳·龙华区",
+        "year": "1年及以上",
+        "degree": "本科",
+        "hr": "马女士",
+        "hrPos": "招聘区域经理",
+        "tags": [
+          "1年及以上",
+          "本科",
+          "linux",
+          "软件工程",
+          "ai",
+          "编程语言",
+          "人工智能",
+          "智能运维",
+          "LLM",
+          "RAG系统构建",
+          "LangChain",
+          "向量数据库",
+          "商业保险",
+          "五险一金",
+          "带薪年假",
+          "绩效奖金",
+          "餐补",
+          "年度体检",
+          "年终奖金",
+          "专业培训",
+          "定期体检",
+          "定期团建"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lhq/170902360.html?s=sou_sou_soulb&t=0_0&req=21731ada70d7394256430e7ba7b02549",
+        "companySize": "10000人以上",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.054037,
+          22.567977
+        ]
+      },
+      "properties": {
+        "jobId": "172346393",
+        "company": "深圳华强实业",
+        "job": "AI应用工程师",
+        "salary": "1-1.5万",
+        "area": "深圳·福田区",
+        "year": "1年及以上",
+        "degree": "本科",
+        "hr": "刘女士",
+        "hrPos": "华强实业",
+        "tags": [
+          "1年及以上",
+          "本科",
+          "数据分析",
+          "编程",
+          "ai",
+          "理工科",
+          "排障",
+          "容器化部署",
+          "文本生成",
+          "chatgpt",
+          "五险一金",
+          "定期体检",
+          "绩效奖金",
+          "专业培训",
+          "餐饮补贴",
+          "带薪年假",
+          "节日福利",
+          "有餐补"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-ftq/172346393.html?s=sou_sou_soulb&t=0_0&req=41860d5e99ead32f6186bc7ffec89569",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.999332,
+          22.594536
+        ]
+      },
+      "properties": {
+        "jobId": "172316407",
+        "company": "深圳市深汇通投资控股集团",
+        "job": "AI应用工程师",
+        "salary": "1.5-3万",
+        "area": "深圳·南山区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "张女士",
+        "hrPos": "人事管理",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "java",
+          "需求分析",
+          "c++",
+          "编程",
+          "方案设计",
+          "软件工程",
+          "性能测试",
+          "docker",
+          "ai",
+          "编程语言"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/172316407.html?s=sou_sou_soulb&t=0_0&req=41860d5e99ead32f6186bc7ffec89569",
+        "companySize": "500-1000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.067883,
+          22.512641
+        ]
+      },
+      "properties": {
+        "jobId": "171246713",
+        "company": "新美亚电子（深圳）",
+        "job": "AI应用工程师 (Java方向)",
+        "salary": "1.5-2.4万·13薪",
+        "area": "深圳·福田区",
+        "year": "5年及以上",
+        "degree": "本科",
+        "hr": "徐先生",
+        "hrPos": "部门主管",
+        "tags": [
+          "5年及以上",
+          "本科",
+          "MCP",
+          "AI",
+          "Agent",
+          "五天八小时制",
+          "五险一金",
+          "餐饮补贴",
+          "专业培训",
+          "年终奖金",
+          "商业意外险",
+          "学历深造补助",
+          "有薪年假"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-ftq/171246713.html?s=sou_sou_soulb&t=0_0&req=2f6a522305421c54affe54e57fa6f94f",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.944733,
+          22.791485
+        ]
+      },
+      "properties": {
+        "jobId": "172137305",
+        "company": "深圳市三利谱光电科技",
+        "job": "AI应用工程师",
+        "salary": "1.2-1.8万",
+        "area": "深圳·光明区",
+        "year": "1-5年",
+        "degree": "本科",
+        "hr": "谢女士",
+        "hrPos": "招聘专员",
+        "tags": [
+          "1-5年",
+          "本科",
+          "erp",
+          "报表",
+          "oa",
+          "ai",
+          "质检",
+          "mes",
+          "机器学习",
+          "深度学习",
+          "框架",
+          "tensorflow",
+          "培训",
+          "五险一金",
+          "专业培训",
+          "年终奖金",
+          "弹性工作"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-gmq/172137305.html?s=sou_sou_soulb&t=0_0&req=2f6a522305421c54affe54e57fa6f94f",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.306277,
+          22.693255
+        ]
+      },
+      "properties": {
+        "jobId": "172123953",
+        "company": "深圳闻储创新科技",
+        "job": "AI应用工程师(A226668)",
+        "salary": "1.5-2.5万·14薪",
+        "area": "深圳·龙岗区",
+        "year": "2年及以上",
+        "degree": "本科",
+        "hr": "方先生",
+        "hrPos": "人力资源",
+        "tags": [
+          "2年及以上",
+          "本科",
+          "五险一金",
+          "带薪年假"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lgq/172123953.html?s=sou_sou_soulb&t=0_0&req=96df198630ad7e7d2913e0014ce33091",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.366465,
+          22.683531
+        ]
+      },
+      "properties": {
+        "jobId": "167828094",
+        "company": "比亚迪",
+        "job": "BI&AI数据分析应用工程师",
+        "salary": "1.5-2万",
+        "area": "深圳·坪山区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "谢女士",
+        "hrPos": "人事招聘",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "计算机",
+          "管理",
+          "需求分析",
+          "sql",
+          "英语",
+          "方案设计",
+          "axure",
+          "ai",
+          "etl",
+          "数据",
+          "五险一金",
+          "绩效奖金",
+          "年终奖金",
+          "定期体检",
+          "带薪年假",
+          "周末双休",
+          "节日福利",
+          "通讯补贴",
+          "免费班车"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-psq/167828094.html?s=sou_sou_soulb&t=0_0&req=96df198630ad7e7d2913e0014ce33091",
+        "companySize": "10000人以上",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.934572,
+          22.519491
+        ]
+      },
+      "properties": {
+        "jobId": "171968687",
+        "company": "深圳市新国都",
+        "job": "AI应用工程师 (MJ001522)",
+        "salary": "1.5-2万",
+        "area": "深圳·南山区",
+        "year": "3-5年",
+        "degree": "本科",
+        "hr": "肖领",
+        "hrPos": "HR",
+        "tags": [
+          "3-5年",
+          "本科",
+          "ai",
+          "数据库",
+          "系统优化",
+          "模型部署",
+          "智能化建设",
+          "信息系统实施",
+          "五险一金",
+          "年终奖金",
+          "周末双休",
+          "节日福利",
+          "带薪年假",
+          "带薪病假",
+          "专业培训",
+          "定期体检",
+          "有餐补",
+          "出差补贴"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/171968687.html?s=sou_sou_soulb&t=0_0&req=96df198630ad7e7d2913e0014ce33091",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.087175,
+          22.627419
+        ]
+      },
+      "properties": {
+        "jobId": "171854709",
+        "company": "高时置业（深圳）",
+        "job": "AI应用工程师",
+        "salary": "1.5-2万",
+        "area": "深圳·龙岗区",
+        "year": "无需经验",
+        "degree": "本科",
+        "hr": "刘女士",
+        "hrPos": "人事行政主管",
+        "tags": [
+          "无需经验",
+          "本科",
+          "需求分析",
+          "软件工程",
+          "ai",
+          "技术方案",
+          "系统集成",
+          "人工智能",
+          "机器学习",
+          "技术选型",
+          "深度学习",
+          "计算机科学",
+          "培训"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lgq/171854709.html?s=sou_sou_soulb&t=0_0&req=834afdf113a24b909916decb03fc4f05",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.41037,
+          22.741807
+        ]
+      },
+      "properties": {
+        "jobId": "170845952",
+        "company": "健康元海滨药业",
+        "job": "AI应用工程师",
+        "salary": "1.2-2万·13薪",
+        "area": "深圳·坪山区",
+        "year": "2年",
+        "degree": "本科",
+        "hr": "刘女士",
+        "hrPos": "HR",
+        "tags": [
+          "2年",
+          "本科",
+          "AI应用工程师",
+          "大模型落地",
+          "模型集成",
+          "自动化工作流",
+          "人工智能开发",
+          "AI自动化",
+          "AI落地工程师",
+          "python",
+          "上线部署",
+          "系统集成",
+          "五险一金",
+          "带薪年假",
+          "年终奖金",
+          "定期体检",
+          "包吃",
+          "包住"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-psq/170845952.html?s=sou_sou_soulb&t=0_0&req=834afdf113a24b909916decb03fc4f05",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.796994,
+          22.745788
+        ]
+      },
+      "properties": {
+        "jobId": "170524530",
+        "company": "奇宏电子（深圳）",
+        "job": "AI应用开发工程师（周末双休+五险一金）",
+        "salary": "1-1.8万",
+        "area": "深圳·宝安区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "杜女士",
+        "hrPos": "招聘专员",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "人工智能",
+          "二次开发",
+          "需求分析",
+          "ai",
+          "图形识别",
+          "语音识别",
+          "算法分析",
+          "周末双休",
+          "五险一金"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-baq/170524530.html?s=sou_sou_soulb&t=0_0&req=834afdf113a24b909916decb03fc4f05",
+        "companySize": "5000-10000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.085631,
+          22.650277
+        ]
+      },
+      "properties": {
+        "jobId": "171788905",
+        "company": "通标标准技术服务有限公司深圳",
+        "job": "IT 需求分析及AI应用工程师",
+        "salary": "1.8-2.5万",
+        "area": "深圳",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "李女士",
+        "hrPos": "招聘",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "ai",
+          "需求分析",
+          "五险一金",
+          "定期体检",
+          "年终奖金",
+          "专业培训",
+          "带薪年假",
+          "补充医疗保险",
+          "员工旅游",
+          "餐饮补贴",
+          "周末双休",
+          "节假日福利",
+          "免费班车",
+          "加班少",
+          "圣诞节假期"
+        ],
+        "href": "http://sgs.51job.com/jobDetail.html?id=171788905",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.95146,
+          22.561996
+        ]
+      },
+      "properties": {
+        "jobId": "170655745",
+        "company": "深圳太太药业",
+        "job": "AI应用工程师/数字化工程师",
+        "salary": "15-20万/年",
+        "area": "深圳·南山区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "周女士",
+        "hrPos": "招聘主管",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "培训",
+          "计算机",
+          "gmp",
+          "测试",
+          "需求分析",
+          "erp",
+          "自动化",
+          "异常处理",
+          "运维",
+          "软件工程",
+          "五险一金",
+          "年终奖金",
+          "定期体检",
+          "带薪年假",
+          "通讯补贴",
+          "交通补贴",
+          "周末双休",
+          "培训"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/170655745.html?s=sou_sou_soulb&t=0_0&req=7d4f661762250c70fd90009da1314cb6",
+        "companySize": "500-1000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.075116,
+          22.540219
+        ]
+      },
+      "properties": {
+        "jobId": "171564396",
+        "company": "深圳市联乐实业",
+        "job": "AI应用工程师",
+        "salary": "7千-1万",
+        "area": "深圳·福田区",
+        "year": "无需经验",
+        "degree": "大专",
+        "hr": "邢先生",
+        "hrPos": "行政人事部经理",
+        "tags": [
+          "无需经验",
+          "大专",
+          "ai",
+          "五险",
+          "项目奖金",
+          "带薪年假",
+          "员工旅游",
+          "年终奖金",
+          "零食下午茶",
+          "定期团建",
+          "交通补贴",
+          "出差补贴",
+          "专业培训"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-ftq/171564396.html?s=sou_sou_soulb&t=0_0&req=7d4f661762250c70fd90009da1314cb6",
+        "companySize": "少于50人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.011307,
+          22.600133
+        ]
+      },
+      "properties": {
+        "jobId": "161846726",
+        "company": "深圳市海力特科技",
+        "job": "AI应用开发工程师",
+        "salary": "1.8-2.5万",
+        "area": "深圳·南山区",
+        "year": "1年及以上",
+        "degree": "本科",
+        "hr": "万红",
+        "hrPos": "行政经理",
+        "tags": [
+          "1年及以上",
+          "本科",
+          "ai",
+          "api接口",
+          "数据清洗",
+          "模型训练",
+          "知识图谱",
+          "知识库管理",
+          "系统架构设计",
+          "算法",
+          "sql",
+          "五险一金",
+          "绩效奖金",
+          "专业培训",
+          "员工旅游",
+          "带薪年假",
+          "周末双休"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/161846726.html?s=sou_sou_soulb&t=0_0&req=34b6d9313f8144189f8d175a6b35be26",
+        "companySize": "少于50人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.05868,
+          22.546337
+        ]
+      },
+      "properties": {
+        "jobId": "172375356",
+        "company": "云链数智科技（深圳）",
+        "job": "高级AI应用开发工程师",
+        "salary": "4-5万",
+        "area": "深圳·福田区",
+        "year": "4年及以上",
+        "degree": "本科",
+        "hr": "姚先生",
+        "hrPos": "招聘主管",
+        "tags": [
+          "4年及以上",
+          "本科",
+          "excel",
+          "word",
+          "ai",
+          "架构设计",
+          "高并发",
+          "api",
+          "版本管理",
+          "代码实现",
+          "提单",
+          "报关单",
+          "年终奖金",
+          "定期体检",
+          "带薪年假",
+          "补充医疗保险",
+          "节日福利",
+          "六险两金"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-ftq/172375356.html?s=sou_sou_soulb&t=0_0&req=c2f871ae7f9c4201b6acdc0afb6e7455",
+        "companySize": "",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.796994,
+          22.745788
+        ]
+      },
+      "properties": {
+        "jobId": "170198377",
+        "company": "奇宏电子（深圳）",
+        "job": "AI 应用开发高级工程师",
+        "salary": "1.5-1.8万",
+        "area": "深圳·宝安区",
+        "year": "3年及以上",
+        "degree": "本科",
+        "hr": "刘女士",
+        "hrPos": "招聘专员",
+        "tags": [
+          "3年及以上",
+          "本科",
+          "需求分析",
+          "vue",
+          "互联网",
+          "ai",
+          "交互设计",
+          "数据清洗",
+          "效果评估",
+          "数据",
+          "流程图",
+          "tensorflow",
+          "五险一金",
+          "绩效奖金",
+          "带薪年假",
+          "周末双休",
+          "节日福利",
+          "培训"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-baq/170198377.html?s=sou_sou_soulb&t=0_0&req=c2f871ae7f9c4201b6acdc0afb6e7455",
+        "companySize": "5000-10000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.943692,
+          22.550702
+        ]
+      },
+      "properties": {
+        "jobId": "171100484",
+        "company": "深圳市瑞维控股",
+        "job": "人力AI应用工程师",
+        "salary": "7-9千·13薪",
+        "area": "深圳·南山区",
+        "year": "1-3年",
+        "degree": "本科",
+        "hr": "叶女士",
+        "hrPos": "招聘经理",
+        "tags": [
+          "1-3年",
+          "本科",
+          "python",
+          "人工智能",
+          "ai",
+          "AI应用",
+          "AI工作流",
+          "人力",
+          "五险一金",
+          "员工旅游",
+          "餐饮补贴",
+          "周末双休",
+          "年终奖金",
+          "定期体检",
+          "过节费",
+          "带薪年假",
+          "专业培训",
+          "有餐补",
+          "定期团建"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/171100484.html?s=sou_sou_soulb&t=0_0&req=c2f871ae7f9c4201b6acdc0afb6e7455",
+        "companySize": "150-500人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.949401,
+          22.533971
+        ]
+      },
+      "properties": {
+        "jobId": "170399265",
+        "company": "中石油深圳新能源研究院",
+        "job": "AI大模型应用工程师（新能源方向）2名",
+        "salary": "39-40万/年",
+        "area": "深圳·南山区",
+        "year": "7年及以上",
+        "degree": "硕士",
+        "hr": "梁女士",
+        "hrPos": "人才发展主管",
+        "tags": [
+          "7年及以上",
+          "硕士",
+          "计算机",
+          "自动化",
+          "解决方案",
+          "docker",
+          "人工智能",
+          "数据预处理",
+          "开源项目",
+          "能源工程",
+          "特征提取",
+          "效果验证",
+          "周末双休"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-nsq/170399265.html?s=sou_sou_soulb&t=0_0&req=69df697b30b0c3651bd9a41a29e23e9f",
+        "companySize": "50-150人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.930377,
+          22.739395
+        ]
+      },
+      "properties": {
+        "jobId": "170138431",
+        "company": "深圳柏垠生物科技",
+        "job": "AI应用工程师",
+        "salary": "2-3万",
+        "area": "深圳·光明区",
+        "year": "2年及以上",
+        "degree": "硕士",
+        "hr": "张先生",
+        "hrPos": "人事经理",
+        "tags": [
+          "2年及以上",
+          "硕士",
+          "机器学习",
+          "nosql",
+          "机器学习模型",
+          "数据库",
+          "数据分析",
+          "五险一金",
+          "定期体检",
+          "绩效奖金",
+          "带薪年假",
+          "交通补贴",
+          "租房补贴",
+          "节日礼物",
+          "年度旅游",
+          "团队旅游",
+          "年底双薪"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-gmq/170138431.html?s=sou_sou_soulb&t=0_0&req=33692529e804e465a81dbbaa69714a7b",
+        "companySize": "50-150人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.07557,
+          22.568198
+        ]
+      },
+      "properties": {
+        "jobId": "171752712",
+        "company": "沛顿科技（深圳）",
+        "job": "AI应用开发工程师",
+        "salary": "1.2-1.5万",
+        "area": "深圳·福田区",
+        "year": "1年及以上",
+        "degree": "本科",
+        "hr": "尹女士",
+        "hrPos": "招聘HR",
+        "tags": [
+          "1年及以上",
+          "本科",
+          "java",
+          "linux",
+          "需求分析",
+          "半导体",
+          "c#",
+          "数据结构",
+          "代码编写",
+          "ai",
+          "RAG",
+          "Python",
+          "六险一金",
+          "餐饮补贴",
+          "通讯补贴",
+          "绩效奖金",
+          "年终奖金",
+          "健康关爱假"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-ftq/171752712.html?s=sou_sou_soulb&t=0_0&req=33692529e804e465a81dbbaa69714a7b",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.117578,
+          22.709293
+        ]
+      },
+      "properties": {
+        "jobId": "170140517",
+        "company": "深圳市聚飞光电",
+        "job": "AI应用工程师",
+        "salary": "1.5-2万·14薪",
+        "area": "深圳·龙岗区",
+        "year": "3年及以上",
+        "degree": "大专",
+        "hr": "李先生",
+        "hrPos": "招聘经理",
+        "tags": [
+          "3年及以上",
+          "大专",
+          "需求分析",
+          "方案设计",
+          "项目开发",
+          "数学",
+          "ai",
+          "数据支持",
+          "机器学习",
+          "数据清洗",
+          "深度学习",
+          "计算机科学",
+          "五险一金",
+          "年终奖金",
+          "定期体检",
+          "绩效奖金",
+          "专业培训",
+          "带薪年假",
+          "通讯补贴",
+          "免费班车",
+          "周末双休",
+          "节日福利",
+          "股票期权"
+        ],
+        "href": "https://jobs.51job.com/shenzhen-lgq/170140517.html?s=sou_sou_soulb&t=0_0&req=33692529e804e465a81dbbaa69714a7b",
+        "companySize": "1000-5000人",
+        "isFraudSuspect": false,
+        "fraudReasons": [],
+        "isAIPM": true
+      },
+      "isDuplicate": false
+    }
+  ]
+}

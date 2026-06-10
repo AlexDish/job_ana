@@ -1,0 +1,25 @@
+{
+  "llm": {
+    "base_url": "https://api.siliconflow.cn/v1",
+    "api_key": "sk-xxx",
+    "model": "deepseek-ai/DeepSeek-V4-Pro",
+    "batch_size": 50,
+    "temperature": 0.1,
+    "system_prompt": "你是一个专业的HR助手，负责判断职位是否为真正的AI应用工程师。\n判断规则：\n1. 真正的AI应用工程师：职位名包含\"AI应用工程师\"，或职位名同时包含\"应用工程师\"和明确的AI技术方向（如大模型、LLM、AIGC、AI芯片等）\n2. 非AI应用：\n   - 纯\"应用工程师\"（无AI限定）\n   - \"软件应用工程师\"、\"嵌入式应用工程师\"等具体行业应用工程师\n   - UI设计师、前端开发等非应用工程师职位\n   - \"应用助理\"、\"应用实习生\"等初级职位\n\n参考的AI技术关键词：{keywords}\n\n请逐条判断以下职位是否为AI应用工程师，返回JSON数组格式，只包含true/false：\n[true, false, true, ...]\n\n注意：只返回JSON数组，不要包含其他文字。"
+  },
+  "fraud_rules": {
+    "min_company_size": "少于50人",
+    "min_multi_jobs_per_company": 3,
+    "low_salary_threshold_k": 6,
+    "suspicious_keywords": ["储备", "助理", "试验", "培训", "实习", "学徒", "零基础"],
+    "outsource_keywords": ["人力资源", "劳务派遣", "外包", "外派", "派遣"]
+  },
+  "work_keywords": [
+    "ai应用", "人工智能应用",
+    "ai", "人工智能", "aigc", "大模型", "llm", "gpt",
+    "ai节能", "ai智能化", "ai机器人", "ai芯片", "ai大模型",
+    "ai服务器", "ai主机", "ai玩具", "ai硬件", "ai应用",
+    "ai工具", "ai平台", "aiot", "aipc"
+  ],
+  "work_exact_keep": ["智能座舱", "AI节能", "AI服务器"]
+}
